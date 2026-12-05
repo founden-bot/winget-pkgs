@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+
+PackageIdentifier: Yap.Yap
+PackageVersion: 0.7.88
+InstallerType: nullsoft
+Scope: user
+ReleaseDate: 2026-11-30
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/founden-bot/yap-releases/releases/download/v0.7.88/Yap-0.7.88-win-x64.exe
+    InstallerSha256: CC4F3C18557126AA993543C85CE3944B83B69C648BCC9D0D9C574ECCFD8A2821
+  - Architecture: arm64
+    InstallerUrl: https://github.com/founden-bot/yap-releases/releases/download/v0.7.88/Yap-0.7.88-win-arm64.exe
+    InstallerSha256: 19EC9CB6A150E731260D40C35C7EC780BC8E4A2168F425AABA4098EB7E3212E9
+ManifestType: installer
+ManifestVersion: 1.6.0

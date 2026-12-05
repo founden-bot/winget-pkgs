@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+
+PackageIdentifier: Yap.Yap
+PackageVersion: 0.7.88
+PackageLocale: en-US
+Publisher: Yap
+PublisherUrl: https://yapapp.cc
+PublisherSupportUrl: https://yapapp.cc/support
+PrivacyUrl: https://yapapp.cc/legal/privacy
+Author: O-mega Enterprise Inc.
+PackageName: Yap
+PackageUrl: https://yapapp.cc/windows
+License: Proprietary
+LicenseUrl: https://yapapp.cc/legal/terms
+Copyright: Copyright (c) O-mega Enterprise Inc.
+ShortDescription: Offline on-device voice dictation for Windows with zero cloud audio uploads
+Description: |-
+  Yap is an offline on-device voice dictation app for Windows 11 and 10.
+  Hold a global hotkey, speak, and clean punctuated text appears at your cursor in any app.
+  Runs NVIDIA Parakeet TDT v3 and Whisper locally across 25+ European languages with zero cloud audio uploads.
+Moniker: yap
+Tags:
+  - dictation
+  - speech-to-text
+  - voice-typing
+  - offline
+  - parakeet
+  - whisper
+  - accessibility
+  - productivity
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
